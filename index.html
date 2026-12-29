@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueUnicorn Studio — Mobile Apps</title>
+  <meta name="description" content="Official developer website of BlueUnicorn Studio — creator of 動物氣象台 (Animal Weather Station) and TravelChina." />
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #162033;
+      --muted: #5b677d;
+      --border: #e4eaf3;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 64px 20px 56px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #e2e8f0;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      letter-spacing: 0.4px;
+    }
+    header h1 {
+      font-size: clamp(28px, 5vw, 40px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+    header p {
+      max-width: 620px;
+      margin: 0 auto;
+      color: #cbd5e1;
+      font-size: 16px;
+    }
+    main {
+      max-width: 980px;
+      margin: -28px auto 56px;
+      padding: 0 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .app-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .app-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      flex-shrink: 0;
+    }
+    .icon-weather { background: linear-gradient(135deg, #fef3c7, #fbbf24); }
+    .icon-travel { background: linear-gradient(135deg, #dbeafe, #3b82f6); }
+    .app-title h2 { font-size: 21px; font-weight: 700; }
+    .app-title span { font-size: 13px; color: var(--muted); }
+    .desc { color: var(--muted); font-size: 15px; margin-bottom: 18px; }
+    .features { list-style: none; margin-bottom: 22px; }
+    .features li { font-size: 14px; color: var(--text); padding: 4px 0; }
+    .features li::before { content: "✓ "; color: var(--primary); font-weight: 700; }
+    .note {
+      font-size: 12px;
+      color: var(--muted);
+      background: #f8fafc;
+      border-radius: 10px;
+      padding: 8px 12px;
+      margin-bottom: 20px;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 10px;
+      transition: all 0.15s ease;
+    }
+    .btn-primary { background: var(--primary); color: #ffffff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .btn-outline:hover { background: #f1f5f9; }
+    .support {
+      margin-top: 32px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .support h3 { font-size: 17px; margin-bottom: 4px; }
+    .support p { font-size: 14px; color: var(--muted); }
+    .support a { color: var(--primary); font-weight: 600; text-decoration: none; }
+    footer { text-align: center; padding: 24px 20px 44px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">BLUEUNICORN STUDIO</div>
+    <h1>實用、溫暖的行動應用程式</h1>
+    <p>專注打造簡潔好用的日常天氣與旅遊工具 App · Simple &amp; delightful mobile apps for everyday life and travel.</p>
+  </header>
+
+  <main>
+    <section class="grid">
+      <article class="card">
+        <div>
+          <div class="app-head">
+            <div class="app-icon icon-weather" aria-hidden="true">🐱</div>
+            <div class="app-title">
+              <h2>動物氣象台</h2>
+              <span>Animal Weather Station · Android &amp; iOS</span>
+            </div>
+          </div>
+          <p class="desc">
+            由芒果、黑糖、愛玉與熊伯四位動物主播陪你看台灣即時天氣、3 小時降雨機率、一週預報、生活穿搭建議與桌面小工具。
+          </p>
+          <ul class="features">
+            <li>台灣全鄉鎮市區即時觀測、逐 3 小時與一週預報</li>
+            <li>天氣特報官方原文即時提醒與安全守護模式</li>
+            <li>多尺寸桌面與鎖定畫面天氣小工具</li>
+            <li>支援繁體中文、簡體中文與 English</li>
+          </ul>
+          <div class="note">
+            天氣資料來源：交通部中央氣象署（Central Weather Administration, Taiwan）
+          </div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=tw.animalwx.app" target="_blank" rel="noopener">Google Play 下載</a>
+          <a class="btn btn-outline" href="https://blueunicorn.github.io/AnimalWeather/privacy.html">隱私權政策</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="app-head">
+            <div class="app-icon icon-travel" aria-hidden="true">🧭</div>
+            <div class="app-title">
+              <h2>TravelChina</h2>
+              <span>Smart Travel Companion · Android &amp; iOS</span>
+            </div>
+          </div>
+          <p class="desc">
+            Your all-in-one smart travel companion for exploring China — discover 950+ attractions, 33 city guides, official metro maps, and essential phrases.
+          </p>
+          <ul class="features">
+            <li>950+ attraction guides with hours &amp; ticket info</li>
+            <li>33 city guides &amp; official metro maps</li>
+            <li>200+ daily travel phrases with pronunciation</li>
+            <li>Offline-friendly favorites &amp; smart search</li>
+          </ul>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.travelchina" target="_blank" rel="noopener">Get on Google Play</a>
+          <a class="btn btn-outline" href="https://blueunicorn.github.io/TravelChina/">App Page</a>
+          <a class="btn btn-outline" href="https://blueunicorn.github.io/TravelChina/privacy.html">Privacy Policy</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="support">
+      <div>
+        <h3>客服與聯絡我們 · Contact &amp; Support</h3>
+        <p>如有任何使用問題、建議或合作洽詢，歡迎來信與我們聯繫。</p>
+      </div>
+      <div>
+        <a href="mailto:collincn2023@gmail.com">collincn2023@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 BlueUnicorn Studio. All rights reserved.
+  </footer>
+</body>
+</html>
